@@ -1,7 +1,14 @@
 # Sass Style Guide 
 
 ## Formatting
-- 2 space indentation. Don’t use tabs
+Use 2 space indentation. Don’t use tabs.
+
+```sass
+.selector {
+  property: value;
+}
+```
+
 - Single property declarations on one line
 - Use whitespace to make sass more readable
 - Closing brace on it’s own line unless a single line declaration
