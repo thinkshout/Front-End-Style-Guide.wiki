@@ -97,8 +97,15 @@ Use media queries inside of selectors instead of writing one big query. It makes
 }
 ```
 
-
-- Properties should be alphabetical 
+Properties should be alphabetical.
+```sass
+.selector {
+  background-color: $rainbow;
+  color: $rainbow-inversion;
+  text-align: center;
+}
+```
+ 
 - Pseudo classes with single colon, Pseudo elements with double colon
 - - Don’t Nest Past 2 levels
 - All Sass for a component stays with component
