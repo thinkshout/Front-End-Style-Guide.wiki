@@ -40,8 +40,20 @@ Use whitespace to make sass more readable.
 }
 ``` 
 
+Closing brace on it’s own line unless it is a single line declaration
+```sass
+// This
+.selector {
+  property: value;
+  property: value;
+}
 
-- Closing brace on it’s own line unless a single line declaration
+// Not this
+.selector {
+  property: value;
+  property: value; }
+```
+
 - Use single quotes (no urls without quotes please)
 - @include at top of the block if possible
 - Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice.
