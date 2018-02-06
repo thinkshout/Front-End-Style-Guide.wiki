@@ -14,8 +14,33 @@ Use 2 space indentation. Don’t use tabs. In the editor of your choice you shou
     property: value;
 }
 ```
-- Single property declarations on one line
-- Use whitespace to make sass more readable
+
+Put single property declarations on one line. Use space before and after the selector.
+```sass
+.selector {
+  property: value;
+  property: value;
+}
+
+.selector { property: value; }
+
+.selector {
+  property: value;
+  property: value;
+}
+```
+
+Use whitespace to make sass more readable.
+```sass
+.selector {
+
+  &.selector {
+    property: value;
+  }
+}
+``` 
+
+
 - Closing brace on it’s own line unless a single line declaration
 - Use single quotes (no urls without quotes please)
 - @include at top of the block if possible
