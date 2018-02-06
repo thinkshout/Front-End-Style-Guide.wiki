@@ -69,7 +69,7 @@ Use single quotes when referencing images or fonts. Don't add paths to resources
 }
 ```
 
-Add @includes at top of the blocks if possible.
+Add `@include` at top of the blocks if possible.
 ```sass
 .selector {
   @include span-columns(4);
@@ -106,7 +106,32 @@ Properties should be alphabetical.
 }
 ```
  
-- Pseudo classes with single colon, Pseudo elements with double colon
-- - Don’t Nest Past 2 levels
+Create pseudo-classes with single colon. Create pseudo-elements with double colon.
+```sass
+// Pseudo-class
+.selector:hover { property: value; }
+
+// Pseudo-element
+.selector::after { property: value; }
+```
+
+Don’t Nest Past 2 levels. Heavy nesting makes for unreadable code. It also makes selectors heavy handed. Use a variation in class names instead of ultra specificity. 
+```sass
+// Use this
+.selector {
+  .text h2 { property: value; }
+  .text p { property: value; }
+}
+
+// Not this
+.selector {
+
+  .text {
+    h2 { property: value; }
+    p { property: value; }
+  }
+}
+```
+
 - All Sass for a component stays with component
 - Avoid using extends as much as possible 
