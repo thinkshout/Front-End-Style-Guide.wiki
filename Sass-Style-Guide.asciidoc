@@ -1,5 +1,3 @@
-# Sass Style Guide 
-
 ## Formatting
 Use 2 space indentation. Don’t use tabs. In the editor of your choice you should have an option to set tabs to 2 spaces. 
 
