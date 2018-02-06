@@ -77,7 +77,7 @@ Add @includes at top of the blocks if possible.
 }
 ```
 
-- Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice. Declarations are also easier to find later.
+Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice. Declarations are also easier to find later.
 ```sass
 // Use this
 .selector {
