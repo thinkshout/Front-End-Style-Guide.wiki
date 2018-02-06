@@ -133,5 +133,14 @@ Don’t Nest Past 2 levels. Heavy nesting makes for unreadable code. It also mak
 }
 ```
 
-- All Sass for a component stays with component
-- Avoid using extends as much as possible 
+Avoid spreading sass for a single component across files. 
+
+Avoid using extends as much as possible. If you need to use an extend, consider whether it's possible to add a class to the element you are trying to style. in the following code, if there are 20 buttons, this code will be copied 20 times into your compiled CSS file. If you use a class it's only copied once.
+
+```sass
+@extend button {
+  property: value;
+  property: value;
+  property: value;
+}
+```
