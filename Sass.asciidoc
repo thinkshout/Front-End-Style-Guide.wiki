@@ -1,0 +1,15 @@
+# Sass Style Guide 
+
+## Formatting
+- 2 space indentation. Don’t use tabs
+- Single property declarations on one line
+- Use whitespace to make sass more readable
+- Closing brace on it’s own line unless a single line declaration
+- Use single quotes (no urls without quotes please)
+- @include at top of the block if possible
+- Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice.
+- Properties should be alphabetical 
+- Pseudo classes with single colon, Pseudo elements with double colon
+- - Don’t Nest Past 2 levels
+- All Sass for a component stays with component
+- Avoid using extends as much as possible 
