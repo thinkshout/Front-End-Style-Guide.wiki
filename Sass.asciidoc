@@ -42,7 +42,7 @@ Use whitespace to make sass more readable.
 
 Closing brace on it’s own line unless it is a single line declaration
 ```sass
-// This
+// Use this
 .selector {
   property: value;
   property: value;
@@ -54,9 +54,50 @@ Closing brace on it’s own line unless it is a single line declaration
   property: value; }
 ```
 
-- Use single quotes (no urls without quotes please)
-- @include at top of the block if possible
-- Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice.
+Use single quotes when referencing images or fonts. Don't add paths to resources without quotes.
+```sass
+// Use this
+.selector {
+  background-image: url('path/to/image');
+  property: value;
+}
+
+// Not this
+.selector {
+  background-image: url(path/to/image);
+  property: value;
+}
+```
+
+Add @includes at top of the blocks if possible.
+```sass
+.selector {
+  @include span-columns(4);
+  property: value;
+}
+```
+
+- Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice. Declarations are also easier to find later.
+```sass
+// Use this
+.selector {
+  property: value;
+
+  @include media-query-mixin(screen) {
+    property: adjusted-value;
+  }
+}
+
+// Not this
+.selector { property: value; }
+
+@include media-query-mixin(screen) {
+  
+  .selector { property: adjusted-value; }
+}
+```
+
+
 - Properties should be alphabetical 
 - Pseudo classes with single colon, Pseudo elements with double colon
 - - Don’t Nest Past 2 levels
