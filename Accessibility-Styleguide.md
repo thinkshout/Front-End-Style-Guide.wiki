@@ -45,7 +45,7 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
 Search icons, Close (X) buttons, mobile menu icons, and anything that is a link, but not using an `<a>` tag should include:
 - [ ] `tab-order="0"` [Tell me more about tab order](https://webaim.org/techniques/keyboard/tabindex)
 - [ ] `role="button"`
-- [ ] title or aria-label, ie: `aria-label="close the search form"`
+- [ ] title or aria-label, ie: `aria-label="close the search form"`. No need for "link to..." The screen reader will say the word "link".
 - [ ] have both hover states and focus states 
 ```
 a {
@@ -71,6 +71,10 @@ _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 ## Search
 - [ ] Using the tab button only, I can access the search form and exit it if I decide to get back to the main site.
 
+## Media
+### Images
+- [ ] All images have alt text that describes the content. No need for "image of..." or "picture of..."
+
 ## Navigation
 ### Mobile Menu
 Using the tab key only I can:
@@ -80,3 +84,18 @@ Using the tab key only I can:
 ### Dropdowns
 Using the tab key only I can:
 - [ ] Navigate through all dropdowns
+
+## WYSIWYG
+Check CKeditor Accessibility check
+*CKeditor Accessibility Checker*
+[CKEditor Accessibility Checker | Drupal.org](https://www.drupal.org/project/ckeditor_a11ychecker)
+
+Ckeditor balloon panel library
+Creditor.com/cke4/addon/balloonpanel (download library: ballonpanel)
+Module
+[CKEditor Balloon Panel | Drupal.org](https://www.drupal.org/project/ckeditor_balloonpanel)
+
+Accessibility module
+[CKEditor Accessibility Checker | Drupal.org](https://www.drupal.org/project/ckeditor_a11ychecker)
+
+Go to wysiwyg and add accessibility checker button
