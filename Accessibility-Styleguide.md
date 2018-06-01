@@ -3,6 +3,7 @@
 
 _Why: This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
+
 ## Identify Roles of Page Regions
 Each block should have an h2, add visibility-hidden if needed, but that way the screen reader can navigate down the page and get the outline of content. Key regions should be identified with the appropriate `role=..." value.
 _Why: Screen readers can navigate the screen by roles/regions or headings. This creates a user friendly map of the page. [Tell me more about Landmarks](https://www.w3.org/TR/wai-aria-practices-1.1/examples/landmarks/banner.html)_
@@ -75,6 +76,7 @@ _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 ## Search
 - [ ] Using the tab button only, I can access the search form and exit it if I decide to get back to the main site.
 
+
 ## Media
 ### Images
 - [ ] All images have alt text that describes the content. No need for "image of..." or "picture of..."
@@ -83,6 +85,7 @@ _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 - [ ] All have to be able to be paused, stopped, and hidden.  
 - [ ] Captions are required. 
 - [ ] Slideshows have pause buttons and focusable indicators left and right.
+
 
 ## Navigation
 ### Mobile Menu
