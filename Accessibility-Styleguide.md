@@ -4,7 +4,8 @@
 _Why: This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
 ## Identify Roles of Page Regions
-_Why: Screen readers can navigate the screen by roles/regions. This creates a user friendly map of the page. [Tell me more about Landmarks](https://www.w3.org/TR/wai-aria-practices-1.1/examples/landmarks/banner.html)_
+Each block should have an h2, add visibility-hidden if needed, but that way the screen reader can navigate down the page and get the outline of content. Key regions should be identified with the appropriate `role=..." value.
+_Why: Screen readers can navigate the screen by roles/regions or headings. This creates a user friendly map of the page. [Tell me more about Landmarks](https://www.w3.org/TR/wai-aria-practices-1.1/examples/landmarks/banner.html)_
 
 - [ ] The search area should have the attribute `role="search"`.
 ```
@@ -47,6 +48,9 @@ Search icons, Close (X) buttons, mobile menu icons, and anything that is a link,
 - [ ] `role="button"`
 - [ ] title or aria-label, ie: `aria-label="close the search form"`. No need for "link to..." The screen reader will say the word "link".
 - [ ] have both hover states and focus states 
+
+If you use “Read more”, add clarity with a title, such as: `title="read more about {{ title-of-section }}`
+Avoid vague link text such as: click here, link, more, or info.
 ```
 a {
   color: black;
@@ -61,7 +65,7 @@ _Why: This allows someone tabbing through the site to access the button, and a s
 
 
 ## Header
-
+- [ ] Each page has one `h1`
 - [ ] The site logo should have an alt tag that makes sense. 
 _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 
@@ -74,6 +78,11 @@ _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 ## Media
 ### Images
 - [ ] All images have alt text that describes the content. No need for "image of..." or "picture of..."
+
+### Videos and Slideshows
+- [ ] All have to be able to be paused, stopped, and hidden.  
+- [ ] Captions are required. 
+- [ ] Slideshows have pause buttons and focusable indicators left and right.
 
 ## Navigation
 ### Mobile Menu
