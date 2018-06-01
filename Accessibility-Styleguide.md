@@ -50,10 +50,9 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
 ```
 a {
   color: black;
+  
   &::hover,
-  &::focus {
-    color: blue;
-  }
+  &::focus { color: blue; }
 }
 ```
 
