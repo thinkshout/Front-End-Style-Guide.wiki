@@ -13,7 +13,8 @@ _**Why** Screen readers can navigate the screen by roles/regions. _
 </form> 
 ```
 - [ ] The header section should have the attribute `role="header"`
-Banner should use `role="banner"`
+
+- [ ] Banner section should use `role="banner"`
 ```
 <div role="banner">
   <h1>page title identifying website<h1>
