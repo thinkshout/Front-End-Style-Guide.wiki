@@ -13,16 +13,16 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
   <input type="submit" value="Search""> 
 </form> 
 ```
-- [ ] The header section should have the attribute `role="header"`
+- [ ] Header: `role="header"`
 
-- [ ] Banner section should use `role="banner"`
+- [ ] Banner: `role="banner"`
 ```
 <div role="banner">
   <h1>page title identifying website<h1>
   .... banner content.... 
 </div>
 ```
-- [ ] Navigation should have the attribute `role="navigation"`
+- [ ] Navigation: `role="navigation"`
 ```
 <div role="navigation">
 
@@ -37,8 +37,8 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
   </ul>
 </div>
 ```
-- [ ] Sidebars should have the attribtue `role="complementary"`
-- [ ] The footer section including copyright, contact info, etc should have `role="contentinfo"`
+- [ ] Sidebars: `role="complementary"`
+- [ ] Footer (including copyright, contact info, etc): `role="contentinfo"`
 
 
 ### Links
