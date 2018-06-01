@@ -4,7 +4,7 @@
 _Why: This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
 ## Identify Roles of Page Regions
-_Why: Screen readers can navigate the screen by roles/regions. This creates a user friendly map of the page_
+_Why: Screen readers can navigate the screen by roles/regions. This creates a user friendly map of the page. [Tell me more about Landmarks](https://www.w3.org/TR/wai-aria-practices-1.1/examples/landmarks/banner.html)_
 
 - [ ] The search area should have the attribute `role="search"`.
 ```
@@ -42,7 +42,7 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
 
 
 ### Links
-- [ ] Anything that is a link, but not using an `<a>` tag should include:
+- [ ] Search icons, Close (X) buttons, mobile menu icons, and anything that is a link, but not using an `<a>` tag should include:
 *  `tab-order="0"` 
 * `role="button"`
 * title or aria-label, ie: `aria-label="close the search form"`
@@ -57,5 +57,17 @@ _Why: This allows someone tabbing through the site to access the button, and a s
 _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 
 ## Forms
-All form inputs should have labels
+- [ ] All form inputs have labels
 
+## Search
+- [ ] Using the tab button only, I can access the search form and exit it if I decide to get back to the main site.
+
+## Navigation
+### Mobile Menu
+Using the tab key only I can:
+- [ ] Enter the mobile menu and access all links
+- [ ] Exit the mobile menu without clicking a link
+
+### Dropdowns
+Using the tab key only I can:
+- [ ] Navigate through all dropdowns
