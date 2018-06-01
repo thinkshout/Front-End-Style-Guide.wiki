@@ -47,7 +47,7 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
 * `role="button"`
 * title or aria-label, ie: `aria-label="close the search form"`
 
-_**Why** This allows someone tabbing through the site to access the button, and a screen reader will treat it like a button even without the button or <a> tag. _
+_Why: This allows someone tabbing through the site to access the button, and a screen reader will treat it like a button even without the button or `<a>` tag._
 - [ ] Icon links should have
 
 
