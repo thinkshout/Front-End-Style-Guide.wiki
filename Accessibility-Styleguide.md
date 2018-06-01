@@ -96,4 +96,39 @@ Using the tab key only I can:
 ### Dropdowns
 Using the tab key only I can:
 - [ ] Navigate through all dropdowns
+Sample of an Accessible dropdown menu: 
+
+## Tables
+- Add a table caption.
+- Mark row and column headings using the ‘scope’ attribute (scope=“col” or “row”)
+
+```
+<table>
+    <caption>Monthly Budget</caption>
+    <thead>
+        <tr>
+            <th scope="col">Month</th>
+            <th scope="col">Amount Earned</th>
+            <th scope="col">Amount Spent</th>
+            <th scope="col">Amount Saved</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            - <th scope="row">January</th>
+            <td>$2500</td>
+            <td>$1500</td>
+            <td>$500</td>
+        </tr>
+        <tr>
+            <th scope="row">February</th>
+            <td>$2700</td>
+            <td>$1500</td>
+            <td>$700</td>
+        </tr>
+    </tbody>
+</table>
+```
+
+
 
