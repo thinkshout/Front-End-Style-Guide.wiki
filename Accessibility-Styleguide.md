@@ -5,14 +5,14 @@ _Why: This is the default skip link in Drupal, but if you don't add the id anywh
 
 ### Identify Roles of Page Regions
 _**Why** Screen readers can navigate the screen by roles/regions. _
-The search area should have the attribute `role="search"`.
+- [ ] The search area should have the attribute `role="search"`.
 ```
 <form role="search"> 
   <input type="search" aria-label="search text" size="20"> 
   <input type="submit" value="Search""> 
 </form> 
 ```
-The header section should have the attribute `role="header"`
+- [ ] The header section should have the attribute `role="header"`
 Banner should use `role="banner"`
 ```
 <div role="banner">
@@ -20,7 +20,7 @@ Banner should use `role="banner"`
   .... banner content.... 
 </div>
 ```
-Navigation should have the attribute `role="navigation"`
+- [ ] Navigation should have the attribute `role="navigation"`
 ```
 <div role="navigation">
 
@@ -35,18 +35,17 @@ Navigation should have the attribute `role="navigation"`
   </ul>
 </div>
 ```
-Sidebars should have the attribtue `role="complementary"`
-Other important regions can use `role="region"`
-The footer section including copyright, contact info, etc should have `role="contentinfo"`
+- [ ] Sidebars should have the attribtue `role="complementary"`
+- [ ] The footer section including copyright, contact info, etc should have `role="contentinfo"`
 
 
 ### Links
-Anything that is a link, but not using an `<a>` tag should include tab-order="0" and role="button"
+- [ ] Anything that is a link, but not using an `<a>` tag should include tab-order="0" and role="button"
 _**Why** This allows someone tabbing through the site to access the button, and a screen reader will treat it like a button even without the button or <a> tag. _
 
 
 ## Header
 
-The site logo should have an alt tag that makes sense. 
+- [ ] The site logo should have an alt tag that makes sense. 
 _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 
