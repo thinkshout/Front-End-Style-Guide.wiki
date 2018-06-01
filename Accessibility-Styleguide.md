@@ -4,7 +4,7 @@
 _Why: This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
 ### Identify Roles of Page Regions
-_**Why** Screen readers can navigate the screen by roles/regions. _
+**_Why: Screen readers can navigate the screen by roles/regions._**
 - [ ] The search area should have the attribute `role="search"`.
 ```
 <form role="search"> 
