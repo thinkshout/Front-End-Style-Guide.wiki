@@ -46,6 +46,16 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
 *  `tab-order="0"` [Tell me more about tab order](https://webaim.org/techniques/keyboard/tabindex)
 * `role="button"`
 * title or aria-label, ie: `aria-label="close the search form"`
+* have both hover states and focus states 
+```
+a {
+  color: black;
+  &::hover,
+  &::focus {
+    color: blue;
+  }
+}
+```
 
 _Why: This allows someone tabbing through the site to access the button, and a screen reader will treat it like a button even without the button or `<a>` tag._
 - [ ] Icon links should have
