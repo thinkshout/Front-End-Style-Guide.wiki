@@ -1,9 +1,38 @@
 ## Globally
 The main body of the site should have an id of `id="main-content"`.
+
 _**Why:** This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
+
+The search area should have the attribute `role="search"`.
+```<form role="search"> 
+  <input type="search" aria-label="search text" size="20"> 
+  <input type="submit" value="Search""> 
+</form> 
+```
+The header section should have the attribute `role="header"`
+Navigation should have the attribute `role="navigation"`
+```
+<div role="navigation">
+
+  <h2>title for navigation area<h2>
+
+  <ul>
+    <li><a href="page1.html">Link 1</a></li>
+    <li><a href="page2.html">Link 2</a></li>
+    <li><a href="page3.html">Link 3</a></li>
+    <li><a href="page4.html">Link 4</a></li>
+    .....
+  </ul>
+</div>
+```
+Sidebars should have the attribtue `role="complementary"`
+Other important regions can use `role="region"`
+The footer section including copyright, contact info, etc should have `role="contentinfo"`
+
 
 
 Anything that is a link, but not using an `<a>` tag should include tab-order="0" and role="button"
+
 _**Why** This allows someone tabbing through the site to access the button, and a screen reader will treat it like a button even without the button or <a> tag. _
 
 
@@ -14,6 +43,5 @@ _Recommendation: `alt="Lehigh Valley Health Network logo"`_
 
 
 ## Search
-The search area should have the attribute role="search"
 
 _**Why** Screen readers can navigate the screen by roles/regions. _
