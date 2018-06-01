@@ -4,7 +4,8 @@ The main body of the site should have an id of `id="main-content"`.
 _**Why:** This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
 The search area should have the attribute `role="search"`.
-```<form role="search"> 
+```
+<form role="search"> 
   <input type="search" aria-label="search text" size="20"> 
   <input type="submit" value="Search""> 
 </form> 
