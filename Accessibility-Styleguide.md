@@ -43,7 +43,7 @@ _Why: Screen readers can navigate the screen by roles/regions. This creates a us
 
 ### Links
 - [ ] Search icons, Close (X) buttons, mobile menu icons, and anything that is a link, but not using an `<a>` tag should include:
-*  `tab-order="0"` 
+*  `tab-order="0"` [Tell me more about tab order](https://webaim.org/techniques/keyboard/tabindex)
 * `role="button"`
 * title or aria-label, ie: `aria-label="close the search form"`
 
