@@ -1,5 +1,5 @@
 ## Globally
--[ ]The main body of the site should have an id of `id="main-content"`.
+-[ ] The main body of the site should have an id of `id="main-content"`.
 
 _Why: This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
