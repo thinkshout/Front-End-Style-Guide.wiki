@@ -1,5 +1,6 @@
 ## Globally
 The main body of the site should have an id of `id="main-content"`.
+
 _**Why:** This is the default skip link in Drupal, but if you don't add the id anywhere it's useless._
 
 ### Identify Roles of Page Regions
