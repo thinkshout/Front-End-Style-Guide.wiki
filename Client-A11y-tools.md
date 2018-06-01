@@ -12,3 +12,10 @@ Accessibility module
 [CKEditor Accessibility Checker | Drupal.org](https://www.drupal.org/project/ckeditor_a11ychecker)
 
 Go to wysiwyg and add accessibility checker button
+
+
+## Video Captions
+CADET free software to add captions to video
+
+YouTube offers a free tool as well, though it's not always accurate. 
+
