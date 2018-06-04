@@ -1,19 +1,20 @@
 Welcome to the Front-End-Style-Guide wiki! Here you will find resources for doing front end work at ThinkShout. This should serve as a guide and not a "must do." Pragmatism over dogmatism, please.
 
-1. Sass:
+**1. Theming Styleguide** 
+  Sass:
   - Formatting
   Twig:
   - Markup
   - Classes
 
-2. Accessibility Styleguide
+**2. Accessibility Styleguide**
 Best practices, code examples and resources
 
-3. A11y Dropdown Sample
+**3. A11y Dropdown Sample**
 A codepen example of an accessible dropdown menu. 
 
-4. Content Creator A11y Tools
+**4. Content Creator A11y Tools**
 Modules and resources for testing, curated for content creators. 
 
-Using VoiceOver
+**Using VoiceOver**
 A resource for using VoiceOver, the built in screen reader on Macs. 
