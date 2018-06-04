@@ -1,9 +1,8 @@
 Welcome to the Front-End-Style-Guide wiki! Here you will find resources for doing front end work at ThinkShout. This should serve as a guide and not a "must do." Pragmatism over dogmatism, please.
 
-**1. SASS Styleguide** 
-
+**1. SASS Styleguide** <br/>
   Sass:
-  - Formatting
+  - Formatting <br/>
   Twig:
   - Markup
   - Classes
