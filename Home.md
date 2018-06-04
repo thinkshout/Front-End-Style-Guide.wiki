@@ -2,7 +2,8 @@ Welcome to the Front-End-Style-Guide wiki! Here you will find resources for doin
 
 **1. SASS Styleguide** <br/>
 Sass:
-* Formatting <br/>
+* Formatting 
+
 Twig:
 * Markup
 * Classes
