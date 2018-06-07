@@ -19,3 +19,6 @@ Modules and resources for testing, curated for content creators.
 
 **Using VoiceOver**
 A resource for using VoiceOver, the built in screen reader on Macs. 
+
+Helpful QA Checklist:
+https://a11yproject.com/checklist
