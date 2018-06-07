@@ -8,17 +8,17 @@ Twig:
 * Markup
 * Classes
 
-**2. Accessibility Styleguide**
+**2. Accessibility Styleguide** <br/>
 Best practices, code examples and resources
 
-**3. A11y Dropdown Sample**
+**3. A11y Dropdown Sample**<br/>
 A codepen example of an accessible dropdown menu. 
 
-**4. Content Creator A11y Tools**
+**4. Content Creator A11y Tools**<br/>
 Modules and resources for testing, curated for content creators. 
 
-**Using VoiceOver**
+**Using VoiceOver**<br/>
 A resource for using VoiceOver, the built in screen reader on Macs. 
 
-Helpful QA Checklist:
+**Helpful QA Checklist:**<br/>
 https://a11yproject.com/checklist
