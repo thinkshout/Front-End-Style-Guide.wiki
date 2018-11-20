@@ -13,5 +13,4 @@
 Take the Easy Wins
 
 3. Bonus Points
-Regions have roles (see Accessibility Tech Roles doc)
-
+Regions are mapped out for users. See [role cheat sheet](https://drive.google.com/file/d/1mdGQnUqqBnSMZFrgLH5F_If6tn6jm_HH/view?usp=sharing) (hint: the doc has 3 slides with examples on the 3rd page)
