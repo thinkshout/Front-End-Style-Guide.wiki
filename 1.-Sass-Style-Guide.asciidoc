@@ -1,7 +1,7 @@
 ## Formatting
 Use 2 space indentation. Don’t use tabs. In the editor of your choice you should have an option to set tabs to 2 spaces. 
 
-```sass
+```scss
 // Use this
 .selector {
   property: value;
@@ -14,7 +14,8 @@ Use 2 space indentation. Don’t use tabs. In the editor of your choice you shou
 ```
 
 Put single property declarations on one line. Use space before and after the selector.
-```sass
+
+```scss
 .selector {
   property: value;
   property: value;
@@ -29,17 +30,19 @@ Put single property declarations on one line. Use space before and after the sel
 ```
 
 Use whitespace to make sass more readable.
-```sass
+
+```scss
 .selector {
 
   &.selector {
     property: value;
   }
 }
-``` 
+```
 
-Closing brace on it’s own line unless it is a single line declaration
-```sass
+Closing brace on its own line unless it is a single line declaration.
+
+```scss
 // Use this
 .selector {
   property: value;
@@ -53,7 +56,8 @@ Closing brace on it’s own line unless it is a single line declaration
 ```
 
 Use single quotes when referencing images or fonts. Don't add paths to resources without quotes.
-```sass
+
+```scss
 // Use this
 .selector {
   background-image: url('path/to/image');
@@ -68,7 +72,8 @@ Use single quotes when referencing images or fonts. Don't add paths to resources
 ```
 
 Add `@include` at top of the blocks if possible.
-```sass
+
+```scss
 .selector {
   @include span-columns(4);
   property: value;
@@ -76,7 +81,8 @@ Add `@include` at top of the blocks if possible.
 ```
 
 Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice. Declarations are also easier to find later.
-```sass
+
+```scss
 // Use this
 .selector {
   property: value;
@@ -90,13 +96,13 @@ Use media queries inside of selectors instead of writing one big query. It makes
 .selector { property: value; }
 
 @include media-query-mixin(screen) {
-  
   .selector { property: adjusted-value; }
 }
 ```
 
 Properties should be alphabetical.
-```sass
+
+```scss
 .selector {
   background-color: $rainbow;
   color: $rainbow-inversion;
@@ -105,7 +111,8 @@ Properties should be alphabetical.
 ```
  
 Create pseudo-classes with single colon. Create pseudo-elements with double colon.
-```sass
+
+```scss
 // Pseudo-class
 .selector:hover { property: value; }
 
@@ -114,7 +121,8 @@ Create pseudo-classes with single colon. Create pseudo-elements with double colo
 ```
 
 Don’t Nest Past 2 levels. Heavy nesting makes for unreadable code. It also makes selectors heavy handed. Use a variation in class names instead of ultra specificity. 
-```sass
+
+```scss
 // Use this
 .selector {
   .text h2 { property: value; }
@@ -135,7 +143,7 @@ Avoid spreading sass for a single component across files.
 
 Avoid using extends as much as possible. If you need to use an extend, consider whether it's possible to add a class to the element you are trying to style. in the following code, if there are 20 buttons, this code will be copied 20 times into your compiled CSS file. If you use a class it's only copied once.
 
-```sass
+```scss
 @extend button {
   property: value;
   property: value;
