@@ -1,4 +1,58 @@
+## Philosophy
+
+Group all styles by component, and avoid spreading Sass for a single component across different files.
+
+Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice. Declarations are also easier to find later.
+
+```scss
+// Use this
+.selector {
+  property: value;
+
+  @include media-query-mixin(screen) {
+    property: adjusted-value;
+  }
+}
+
+// Not this
+.selector { property: value; }
+
+@include media-query-mixin(screen) {
+  .selector { property: adjusted-value; }
+}
+```
+
+Don’t Nest Past 2 levels. Heavy nesting makes for unreadable code. It also makes selectors heavy handed. Use a variation in class names instead of ultra specificity. 
+
+```scss
+// Use this
+.selector {
+  .text h2 { property: value; }
+  .text p { property: value; }
+}
+
+// Not this
+.selector {
+
+  .text {
+    h2 { property: value; }
+    p { property: value; }
+  }
+}
+```
+
+Avoid using extends as much as possible. If you need to use an extend, consider whether it's possible to add a class to the element you are trying to style. in the following code, if there are 20 buttons, this code will be copied 20 times into your compiled CSS file. If you use a class it's only copied once.
+
+```scss
+@extend button {
+  property: value;
+  property: value;
+  property: value;
+}
+```
+
 ## Formatting
+
 Use 2 space indentation. Don’t use tabs. In the editor of your choice you should have an option to set tabs to 2 spaces. 
 
 ```scss
@@ -6,7 +60,9 @@ Use 2 space indentation. Don’t use tabs. In the editor of your choice you shou
 .selector {
   property: value;
 }
+```
 
+```scss
 // Not this
 .selector {
     property: value;
@@ -29,7 +85,7 @@ Put single property declarations on one line. Use space before and after the sel
 }
 ```
 
-Use whitespace to make sass more readable.
+Use whitespace to make Sass more readable.
 
 ```scss
 .selector {
@@ -80,26 +136,6 @@ Add `@include` at top of the blocks if possible.
 }
 ```
 
-Use media queries inside of selectors instead of writing one big query. It makes for smaller CSS files and prevents writing selectors twice. Declarations are also easier to find later.
-
-```scss
-// Use this
-.selector {
-  property: value;
-
-  @include media-query-mixin(screen) {
-    property: adjusted-value;
-  }
-}
-
-// Not this
-.selector { property: value; }
-
-@include media-query-mixin(screen) {
-  .selector { property: adjusted-value; }
-}
-```
-
 Properties should be alphabetical.
 
 ```scss
@@ -118,35 +154,4 @@ Create pseudo-classes with single colon. Create pseudo-elements with double colo
 
 // Pseudo-element
 .selector::after { property: value; }
-```
-
-Don’t Nest Past 2 levels. Heavy nesting makes for unreadable code. It also makes selectors heavy handed. Use a variation in class names instead of ultra specificity. 
-
-```scss
-// Use this
-.selector {
-  .text h2 { property: value; }
-  .text p { property: value; }
-}
-
-// Not this
-.selector {
-
-  .text {
-    h2 { property: value; }
-    p { property: value; }
-  }
-}
-```
-
-Avoid spreading sass for a single component across files. 
-
-Avoid using extends as much as possible. If you need to use an extend, consider whether it's possible to add a class to the element you are trying to style. in the following code, if there are 20 buttons, this code will be copied 20 times into your compiled CSS file. If you use a class it's only copied once.
-
-```scss
-@extend button {
-  property: value;
-  property: value;
-  property: value;
-}
 ```
